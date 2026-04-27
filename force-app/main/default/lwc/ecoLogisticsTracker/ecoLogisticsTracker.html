@@ -1,0 +1,14 @@
+<template>
+    <lightning-card title="Eco-Logistics Intelligence" icon-name="custom:custom98">
+        <div class="slds-p-around_medium">
+            <p class="slds-m-bottom_small">Consulte o status em tempo real no sistema externo:</p>
+            <lightning-button label="Rastrear Pedido" variant="brand" onclick={handleTrack}></lightning-button>
+            
+            <template if:true={trackingData}>
+                <div class="slds-m-top_medium slds-box slds-theme_shade">
+                    <p><strong>Resultado:</strong> {trackingData}</p>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>
