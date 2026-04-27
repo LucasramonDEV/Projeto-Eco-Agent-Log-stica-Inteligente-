@@ -1,18 +1,24 @@
-# Salesforce DX Project: Next Steps
+# 🚀 Eco-Agent: Logística Inteligente com Salesforce
 
-Now that you’ve created a Salesforce DX project, what’s next? Here are some documentation resources to get you started.
+Este projeto demonstra uma solução de rastreio de pedidos integrada, utilizando o poder do **Salesforce Apex** e **Lightning Web Components (LWC)** para consumir dados em tempo real de uma API externa.
 
-## How Do You Plan to Deploy Your Changes?
+## 🧠 Arquitetura da Solução
+A solução foi desenhada para ser escalável e compatível com a nova era de IA do Salesforce (**Agentforce**):
 
-Do you want to deploy a set of changes, or create a self-contained application? Choose a [development model](https://developer.salesforce.com/tools/vscode/en/user-guide/development-models).
+- **Apex Service Layer:** Classe `LogisticsAgentService` que gerencia Callouts REST, utilizando tratamento de exceções e parsing de JSON dinâmico.
+- **Anotações Híbridas:** Implementação de `@InvocableMethod` para compatibilidade com Agentforce/Flows e `@AuraEnabled` para interface visual.
+- **Frontend (LWC):** Componente reativo que permite ao usuário final consultar status de pedidos sem sair da plataforma.
+- **Mock Integration:** Integração com Postman Mock Server para simular um ambiente de logística real.
 
-## Configure Your Salesforce DX Project
+## 🛠️ Tecnologias e Habilidades
+- **Apex:** Callouts, JSON Deserialization, Invocable Methods.
+- **LWC:** Lifecycle hooks, @track decorators, Apex imperative calling.
+- **Ferramentas:** VS Code, Salesforce CLI, Git, Postman.
+- **Segurança:** Configuração de Remote Site Settings e segurança de API Keys.
 
-The `sfdx-project.json` file contains useful configuration information for your project. See [Salesforce DX Project Configuration](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_ws_config.htm) in the _Salesforce DX Developer Guide_ for details about this file.
+## 📈 Como Testar
+1. O componente `ecoLogisticsTracker` pode ser adicionado a qualquer Home Page ou App Page.
+2. Ao clicar em "Rastrear", o sistema busca dados em tempo real no servidor externo configurado.
 
-## Read All About It
-
-- [Salesforce Extensions Documentation](https://developer.salesforce.com/tools/vscode/)
-- [Salesforce CLI Setup Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_setup.meta/sfdx_setup/sfdx_setup_intro.htm)
-- [Salesforce DX Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_intro.htm)
-- [Salesforce CLI Command Reference](https://developer.salesforce.com/docs/atlas.en-us.sfdx_cli_reference.meta/sfdx_cli_reference/cli_reference.htm)
+---
+Desenvolvido por [Lucas Ramon](https://github.com/LucasramonDEV) - Especialista Salesforce em formação com 9 Superbadges.
