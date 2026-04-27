@@ -23,7 +23,7 @@ public with sharing class LogisticsAgentService {
         HttpRequest req = new HttpRequest();
         req.setEndpoint('https://c2f9c7b3-93f9-425b-aeaa-b2c697694588.mock.pstmn.io/rastreio');
         req.setMethod('GET');
-        req.setHeader('x-api-key', 'PMAK-69ef571a6b9df60001aacfaa-85adf910cf136858962e6327faf7a54783');
+        req.setHeader('x-api-key', 'SUA_CHAVE_AQUI');
 
         try {
             Http http = new Http();
